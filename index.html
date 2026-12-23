@@ -27,7 +27,7 @@
   <!--
     - custom css link
   -->
-  <link rel="stylesheet" href="./assets/css/style.css?v=2.8">
+  <link rel="stylesheet" href="./assets/css/style.css?v=2.9">
 
   <!--
     - google font link
@@ -428,19 +428,15 @@
                 <div class="service-content-box">
                   <h4 class="h4 service-item-title">Fair Perturbation of Student Code with Language Models</h4>
                   <p class="service-item-text">Research under Prof. Smaranda Muresan at Columbia, studying whether LLMs can fairly perturb a set of diverse correct student solutions through bug injection and alternative-solution generation. Fairness is measured across the set by coverage, specificity, comparability and difficulty parity, with edit signatures and hunk ablation checking that each perturbation is a clean single edit. Results are tested against shuffled chance baselines using bootstrap confidence intervals and Holm-corrected permutation tests, and a vLLM harness validates generated bugs by sandboxed test execution over CodeContests+ problems and 26,145 human C++ solutions.</p>
-                </div>
-              </div>
-            </li>
-
-            <li class="service-item">
-              <div class="service-link">
-                <div class="service-content-box">
-                  <h4 class="h4 service-item-title">Calibration Drift in Medical LLMs During Fine-Tuning</h4>
-                  <p class="service-item-text">Fine-tuned MedGemma 1.5 4B on MedQA with 4-bit QLoRA, comparing cross-entropy against a Brier-augmented loss; fine-tuning raised accuracy from 42.6% to 60.5%. Much of the base model's miscalibration came from multiple-choice selection bias against answer C, and a training-free letter offset with temperature scaling lowered expected calibration error by 77%. Post-hoc temperature scaling also repaired overtrained models, while Brier regularization gave no consistent gain.</p>
-                  <div class="social-icons">
-                    <a href="https://github.com/ramyapalti/Calibration-Drift-in-Medical-LLMs" target="_blank" rel="noopener noreferrer" class="social-icon" title="View code on GitHub" aria-label="View code on GitHub">
-                      <ion-icon name="logo-github"></ion-icon>
-                    </a>
+                  <div class="tech-stack">
+                    <span class="tech-stack-label">Tech Stack:</span>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">vLLM</span>
+                    <span class="tech-tag">Gemma</span>
+                    <span class="tech-tag">Qwen</span>
+                    <span class="tech-tag">CodeContests+</span>
+                    <span class="tech-tag">Permutation Tests</span>
+                    <span class="tech-tag">Bootstrap</span>
                   </div>
                 </div>
               </div>
@@ -449,12 +445,44 @@
             <li class="service-item">
               <div class="service-link">
                 <div class="service-content-box">
-                  <h4 class="h4 service-item-title">Safe Semantic Caching for Enterprise RAG</h4>
-                  <p class="service-item-text">Built a verified semantic cache for Sentarian that answers a repeat question from cache only when the hit passes similarity, access-scope and time-validity checks and an LLM-as-a-judge, with misses falling through to RAG. On a 460-phrasing benchmark with hard negatives, score fusion and cascaded verification raised correct hits from 29% to 76% at a 2% false-hit rate and cut mean response time by 59%, and 4-bit NF4 quantization shrank the judge's memory from 8.6 to 3.2 GB.</p>
-                  <div class="social-icons">
-                    <a href="https://github.com/ramyapalti/safe-semantic-caching-for-enterprise-rag" target="_blank" rel="noopener noreferrer" class="social-icon" title="View code on GitHub" aria-label="View code on GitHub">
+                  <div class="project-title-row">
+                    <h4 class="h4 service-item-title">Calibration Drift in Medical LLMs During Fine-Tuning</h4>
+                    <a href="https://github.com/ramyapalti/Calibration-Drift-in-Medical-LLMs" target="_blank" rel="noopener noreferrer" class="repo-icon-link" title="View code on GitHub" aria-label="View code on GitHub">
                       <ion-icon name="logo-github"></ion-icon>
                     </a>
+                  </div>
+                  <p class="service-item-text">Fine-tuned MedGemma 1.5 4B on MedQA with 4-bit QLoRA, comparing cross-entropy against a Brier-augmented loss; fine-tuning raised accuracy from 42.6% to 60.5%. Much of the base model's miscalibration came from multiple-choice selection bias against answer C, and a training-free letter offset with temperature scaling lowered expected calibration error by 77%. Post-hoc temperature scaling also repaired overtrained models, while Brier regularization gave no consistent gain.</p>
+                  <div class="tech-stack">
+                    <span class="tech-stack-label">Tech Stack:</span>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">PyTorch</span>
+                    <span class="tech-tag">Hugging Face</span>
+                    <span class="tech-tag">QLoRA</span>
+                    <span class="tech-tag">MedGemma</span>
+                    <span class="tech-tag">Temperature Scaling</span>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-link">
+                <div class="service-content-box">
+                  <div class="project-title-row">
+                    <h4 class="h4 service-item-title">Safe Semantic Caching for Enterprise RAG</h4>
+                    <a href="https://github.com/ramyapalti/Safe-Semantic-Caching-for-Enterprise-RAG" target="_blank" rel="noopener noreferrer" class="repo-icon-link" title="View code on GitHub" aria-label="View code on GitHub">
+                      <ion-icon name="logo-github"></ion-icon>
+                    </a>
+                  </div>
+                  <p class="service-item-text">Built a verified semantic cache for Sentarian that answers a repeat question from cache only when the hit passes similarity, access-scope and time-validity checks and an LLM-as-a-judge, with misses falling through to RAG. On a 460-phrasing benchmark with hard negatives, score fusion and cascaded verification raised correct hits from 29% to 76% at a 2% false-hit rate and cut mean response time by 59%, and 4-bit NF4 quantization shrank the judge's memory from 8.6 to 3.2 GB.</p>
+                  <div class="tech-stack">
+                    <span class="tech-stack-label">Tech Stack:</span>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">vLLM</span>
+                    <span class="tech-tag">BGE-M3</span>
+                    <span class="tech-tag">Qwen3</span>
+                    <span class="tech-tag">LLM-as-a-Judge</span>
+                    <span class="tech-tag">Quantization</span>
                   </div>
                 </div>
               </div>
@@ -465,6 +493,11 @@
                 <div class="service-content-box">
                   <h4 class="h4 service-item-title">Song Lyric Generation</h4>
                   <p class="service-item-text">Built a sentiment-conditioned LSTM lyric generator that injects sentiment embeddings for controllable tone and style</p>
+                  <div class="tech-stack">
+                    <span class="tech-stack-label">Tech Stack:</span>
+                    <span class="tech-tag">LSTM</span>
+                    <span class="tech-tag">Sentiment Embeddings</span>
+                  </div>
                 </div>
               </div>
             </li>
@@ -474,6 +507,12 @@
                 <div class="service-content-box">
                   <h4 class="h4 service-item-title">Image Caption Validation</h4>
                   <p class="service-item-text">Built a multimodal consistency classifier combining CNN visual features with LSTM caption encodings to score image–caption alignment, achieving ~86% accuracy on MS COCO dataset.</p>
+                  <div class="tech-stack">
+                    <span class="tech-stack-label">Tech Stack:</span>
+                    <span class="tech-tag">CNN</span>
+                    <span class="tech-tag">LSTM</span>
+                    <span class="tech-tag">MS COCO</span>
+                  </div>
                 </div>
               </div>
             </li>
@@ -483,6 +522,12 @@
                 <div class="service-content-box">
                   <h4 class="h4 service-item-title">Question Answering System</h4>
                   <p class="service-item-text">Built a factoid QA model using a BERT encoder with a BiLSTM span predictor, achieving 91% F1 score on SQuAD via dual start–end boundary classifiers</p>
+                  <div class="tech-stack">
+                    <span class="tech-stack-label">Tech Stack:</span>
+                    <span class="tech-tag">BERT</span>
+                    <span class="tech-tag">BiLSTM</span>
+                    <span class="tech-tag">SQuAD</span>
+                  </div>
                 </div>
               </div>
             </li>
@@ -492,6 +537,12 @@
                 <div class="service-content-box">
                   <h4 class="h4 service-item-title">Document Classification and Representation Analysis</h4>
                   <p class="service-item-text">Implemented binary and count Bag-of-Words representations for the 20 Newsgroups dataset and trained Multinomial and Poisson Naive Bayes models, achieving ~82% and ~74% accuracy respectively</p>
+                  <div class="tech-stack">
+                    <span class="tech-stack-label">Tech Stack:</span>
+                    <span class="tech-tag">Naive Bayes</span>
+                    <span class="tech-tag">Bag-of-Words</span>
+                    <span class="tech-tag">20 Newsgroups</span>
+                  </div>
                 </div>
               </div>
             </li>
@@ -501,6 +552,11 @@
                 <div class="service-content-box">
                   <h4 class="h4 service-item-title">P2P Cryptocurrency Network</h4>
                   <p class="service-item-text">Built a discrete-event simulator for a multi-peer blockchain network with PoW mining and latency modeling. Evaluated Selfish/Stubborn Mining attacks by analyzing attacker–honest block ratios against theoretical benchmarks</p>
+                  <div class="tech-stack">
+                    <span class="tech-stack-label">Tech Stack:</span>
+                    <span class="tech-tag">Discrete-event Simulation</span>
+                    <span class="tech-tag">Proof of Work</span>
+                  </div>
                 </div>
               </div>
             </li>
@@ -510,6 +566,12 @@
                 <div class="service-content-box">
                   <h4 class="h4 service-item-title">Compiler Design</h4>
                   <p class="service-item-text">Developed a compiler from scratch for a C-like language using lex/yacc. Implemented scanning, parsing, TAC/RTL generation, and register-allocation algorithms</p>
+                  <div class="tech-stack">
+                    <span class="tech-stack-label">Tech Stack:</span>
+                    <span class="tech-tag">lex</span>
+                    <span class="tech-tag">yacc</span>
+                    <span class="tech-tag">TAC/RTL</span>
+                  </div>
                 </div>
               </div>
             </li>
@@ -519,6 +581,12 @@
                       <div class="service-content-box">
                           <h4 class="h4 service-item-title">POS Tagging</h4>
                           <p class="service-item-text">Implemented vector-based POS tagging with Feed Forward NEural Networks and HMM-Viterbi on the Brown Corpus with generative (P(t,w)) and discriminative (P(w|t)) models, performing 5-fold CV and analyzing common tag confusions such as NOUN–VERB and unknown-word biases</p>
+                  <div class="tech-stack">
+                    <span class="tech-stack-label">Tech Stack:</span>
+                    <span class="tech-tag">Feed-forward NN</span>
+                    <span class="tech-tag">HMM-Viterbi</span>
+                    <span class="tech-tag">Brown Corpus</span>
+                  </div>
                       </div>
                   </div>
               </li>
@@ -528,6 +596,12 @@
                       <div class="service-content-box">
                           <h4 class="h4 service-item-title">Word-Sense-Disambiguation</h4>
                           <p class="service-item-text">Implemented Word Sense Disambiguation on NLTK datasets using Extended Lesk and PageRank-based algorithms to identify the most context-appropriate word senses</p>
+                  <div class="tech-stack">
+                    <span class="tech-stack-label">Tech Stack:</span>
+                    <span class="tech-tag">NLTK</span>
+                    <span class="tech-tag">Extended Lesk</span>
+                    <span class="tech-tag">PageRank</span>
+                  </div>
                       </div>
                   </div>
               </li>
@@ -537,6 +611,12 @@
                       <div class="service-content-box">
                           <h4 class="h4 service-item-title">Bash-like Shell with Multithreading</h4>
                           <p class="service-item-text">Enhanced the xv6 OS by adding system calls and improving memory/process management. Built a bash-like shell supporting serial, parallel, foreground, and background execution</p>
+                  <div class="tech-stack">
+                    <span class="tech-stack-label">Tech Stack:</span>
+                    <span class="tech-tag">xv6</span>
+                    <span class="tech-tag">C</span>
+                    <span class="tech-tag">Multithreading</span>
+                  </div>
                           <!--                  <div class="media-container">-->
                           <!--                    <video src="./assets/virtual-keyboard-demo.mp4" controls width="100%"></video>-->
                           <!--                  </div>-->

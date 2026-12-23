@@ -2481,3 +2481,32 @@ textarea.form-input::-webkit-resizer { display: none; }
   font-size: var(--fs-7);
   font-weight: var(--fw-500);
 }
+
+/**
+ * PROJECT TITLE ROW - title with a repository icon beside it
+ */
+
+.project-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 7px;
+}
+
+.project-title-row .service-item-title { margin-bottom: 0; }
+
+.repo-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--orange-yellow-crayola);
+  font-size: 24px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.repo-icon-link:hover {
+  color: var(--white-1);
+  transform: translateY(-2px);
+}
